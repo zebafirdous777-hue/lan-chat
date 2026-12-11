@@ -1,0 +1,6 @@
+{
+  "name": "LAN-Continuity",
+  "description": "Adaptive LAN Chat Application Using the ALCRA Algorithm with Primary/Backup Coordinators, Independent Failure Monitoring, Priority Message Scheduling, and Excel Persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
